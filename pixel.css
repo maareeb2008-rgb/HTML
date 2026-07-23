@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+/* 🔹 NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  position: fixed;
+  z-index: 2;
+  top: 0;
+  background-color:white;
+  
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links li {
+  cursor: pointer;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap:6px;
+}
+
+.right input {
+  padding: 8px 15px;
+  border-radius: 10px;
+  border: 1px solid blue;
+}
+
+.right button {
+  padding: 8px 15px;
+  border: none;
+  background: blue;
+  color: white;
+  border-radius: 10px;
+}
+
+/* 🔹 HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+}
+
+.left h1 {
+  font-size: 40px;
+}
+
+.btns {
+  margin-top: 20px;
+}
+
+.explore {
+  background: blue;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+.create {
+  padding: 10px 20px;
+border-radius: 10px;
+  border: 1px solid blue;
+  margin-left: 10px;
+}
+
+.right-img img {
+  border-radius: 15px;
+}
+
+h1{
+text-align: center;
+}
+h2{
+  text-align: center;
+}
